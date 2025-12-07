@@ -1,4 +1,12 @@
-# Getting Started with Create React App
+# React 18 & 19 Özellikleri Demo Projesi
+
+Bu proje React 18 ve 19'un yeni özelliklerini ve React Server Components'i gösteren bir demo projesidir.
+
+## 📚 Dokümantasyon
+
+Detaylı Türkçe dokümantasyon için **[REACT_18_19_OZELLIKLERI.md](./REACT_18_19_OZELLIKLERI.md)** dosyasına bakın.
+
+## 🚀 Hızlı Başlangıç
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
